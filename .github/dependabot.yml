@@ -1,4 +1,4 @@
-version: 2
+version: 2 # exercise step 4 retry trigger
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
